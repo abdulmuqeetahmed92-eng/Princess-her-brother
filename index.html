@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Princess & Hero Adventure</title>
+    <meta name="description" content="A fun Super Mario-inspired platformer game for kids featuring Princess Zara and Hero Hamza!">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas" width="800" height="480"></canvas>
+        <div id="touch-controls">
+            <div class="touch-left-group">
+                <button class="touch-btn" id="btn-left">◀</button>
+                <button class="touch-btn" id="btn-right">▶</button>
+            </div>
+            <div class="touch-center-group">
+                <button class="touch-btn" id="btn-start" style="font-size:16px; width:80px; border-radius:20px">START</button>
+            </div>
+            <div class="touch-right-group">
+                <button class="touch-btn" id="btn-special" style="font-size:18px">✨</button>
+                <button class="touch-btn" id="btn-jump">▲</button>
+            </div>
+        </div>
+    </div>
+    <script src="js/engine.js"></script>
+    <script src="js/world.js"></script>
+    <script src="js/game.js"></script>
+</body>
+</html>
